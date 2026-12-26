@@ -1,0 +1,11 @@
+# Local mockups and scripts
+.superpowers/
+.direnv/
+.gradle/
+build/
+bin/
+run/
+docs/superpowers/
+.idea/
+core.*
+logs/
